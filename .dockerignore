@@ -1,0 +1,20 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+**
+!requirements-serving.txt
+!requirements-lock-linux-serving.txt
+!src
+!src/qnd
+!src/qnd/*.py
+!dashboard
+!dashboard/app.py
+!.streamlit
+!.streamlit/config.toml
+!scripts
+!scripts/serve.py
+!artifacts
+!artifacts/benchmark.json
+!artifacts/manifest.json
+!artifacts/models
+!artifacts/models/*.npz
+!artifacts/models/*.json
+!Dockerfile
